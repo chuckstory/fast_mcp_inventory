@@ -1,0 +1,1 @@
+"""FastMCP inventory server package."""
